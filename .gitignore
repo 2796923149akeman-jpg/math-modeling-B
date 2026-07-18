@@ -1,0 +1,6 @@
+.codex_deps/
+.mpl_cache/
+.agents/
+__pycache__/
+*.pyc
+

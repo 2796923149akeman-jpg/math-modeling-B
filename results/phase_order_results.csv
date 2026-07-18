@@ -1,0 +1,9 @@
+﻿group,attachment,material,angle_deg,extrema,point_count,thickness_phase_um,order_rmse
+SiC_joint,attachment1,SiC,10.0,peak,8,8.358574545651758,0.10325164824680245
+SiC_joint,attachment1,SiC,10.0,valley,8,7.995718719634701,0.07400034295232133
+SiC_joint,attachment2,SiC,15.0,peak,8,8.146142680999448,0.11795957920106982
+SiC_joint,attachment2,SiC,15.0,valley,8,7.928903094979007,0.08475461860224741
+Si_joint,attachment3,Si,10.0,peak,5,3.4932426935450445,0.026593671383382495
+Si_joint,attachment3,Si,10.0,valley,6,3.549842007672347,0.045450398947803734
+Si_joint,attachment4,Si,15.0,peak,5,3.450826720781253,0.029528655203282857
+Si_joint,attachment4,Si,15.0,valley,6,3.527630414953134,0.04214142185784889
